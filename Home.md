@@ -1,0 +1,1 @@
+Welcome to Shidoki wiki!
