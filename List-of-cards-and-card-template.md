@@ -1,8 +1,25 @@
 ## CARD TEMPLATE 
 Name : <br/>
 Type : <br/>
-Mana :  | HP : - | Def : - | Atk : - | Range : - | Move : - <br/><br/>
-Special effect : --- <br/>
+<table>
+ <tr>
+  <th>Mana</th>
+  <th>HP</th>
+  <th>Def</th>
+  <th>Atk</th>
+  <th>Range</th>
+  <th>Move</th>
+ </tr>
+ <tr>
+  <td>X</td>
+  <td>X</td>
+  <td>X</td>
+  <td>X</td>
+  <td>X</td>
+  <td>X</td>
+ </tr>
+</table>
+Special effect : <br/><br/>
 <p>Abilité 1 :
  <ul>
   <li>Nom : </li>
